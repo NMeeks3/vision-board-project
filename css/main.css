@@ -1,0 +1,64 @@
+body {
+    background: #E8E8E8;
+    color: #3b3b3b;
+}
+#vision-board {
+    width: 1200px;
+    height: 850px;
+    margin: 50px auto;
+    overflow: auto;
+    background-image: url('../img/background.png');  
+    background-size: cover;
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.block {
+   /*** outline: 2px dotted darkcyan;***/
+    float: left;
+    box-sizing: border-box;
+    width: 400px;
+}
+.small-block {
+    height: 210px;
+    padding: 20px 40px;
+}
+.large-block {
+    height: 430px;
+    padding: 70px 40px;
+}
+.center {
+    text-align: center;
+    
+}
+.right {
+    text-align: right;
+}
+.corner-block {
+    background: #FFFFFF;
+}
+.middle-block {
+    background: #3B3B3B;
+    color: #FFFFFF;
+}
+.highlight {
+    background: #FFF44F;
+    font-size: 18px;
+    padding: 5px 10px;
+}
+strong {
+    font-size: 38px;
+    line-height: 38px;
+    text-transform: none;
+}
+.title {
+    font-size: 30px;
+    margin: 10px 0;
+}
+.year {
+    font-size: 18px;
+    font-family: Permanent Marker, cursive;
+}
+.top-padding {
+    padding-top: 50px;
+}
